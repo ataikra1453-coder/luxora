@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Altın Bileklik | Luxora</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="ust-bilgi">
+
+    <span>✦</span>
+    Ücretsiz Kargo
+
+    <span>•</span>
+
+    Güvenli Alışveriş
+
+    <span>•</span>
+
+    Premium Kalite
+
+    <span>•</span>
+
+    Özenli Paketleme
+
+</div>
+
+
+
+<header class="site-header">
+
+
+    <a href="index.html" class="logo">
+
+        LUXORA
+
+        <span>JEWELRY</span>
+
+    </a>
+
+
+    <nav class="ana-nav">
+
+        <a href="index.html">
+            Ana Sayfa
+        </a>
+
+        <a href="index.html#urunler">
+            Koleksiyon
+        </a>
+
+        <a href="index.html#hakkimizda">
+            Hakkımızda
+        </a>
+
+        <a href="index.html#yorumlar">
+            Müşteri Yorumları
+        </a>
+
+        <a href="index.html#iletisim">
+            İletişim
+        </a>
+
+    </nav>
+
+
+    <div class="header-sag">
+
+
+        <button
+            class="header-icon"
+            onclick="favorileriGoster()"
+            aria-label="Favoriler">
+
+            ♡
+
+            <span id="favori-sayisi">
+                0
+            </span>
+
+        </button>
+
+
+        <button
+            class="sepet-btn"
+            onclick="sepetiAc()">
+
+            <span class="sepet-ikon">
+                🛒
+            </span>
+
+            <span>Sepet</span>
+
+            <span id="sepet-sayisi">
+                0
+            </span>
+
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<main class="urun-detay">
+
+
+    <a
+        href="index.html#urunler"
+        class="geri-don">
+
+        ← Koleksiyona Dön
+
+    </a>
+
+
+    <div class="urun-detay-container">
+
+
+        <div class="urun-detay-foto">
+
+            <span class="detay-etiket">
+                ÖZEL
+            </span>
+
+
+            <button
+    class="favori-btn"
+    data-urun-id="altin-bileklik"
+    onclick="event.preventDefault(); favoriEkle(this, 'Altın Bileklik')"
+    aria-label="Favorilere ekle">
+    ♡
+</button>
+
+
+            <img
+                src="images/altin-bileklik.jpg"
+                alt="Luxora Altın Bileklik">
+
+        </div>
+
+
+
+        <div class="urun-bilgileri">
+
+            <span class="urun-kategori">
+                BİLEKLİK
+            </span>
+
+
+            <h1>
+                Altın Bileklik
+            </h1>
+
+
+            <div class="urun-yildiz">
+
+                ★★★★★
+
+                <span>
+                    4.9 · 21 değerlendirme
+                </span>
+
+            </div>
+
+
+            <div class="detay-fiyat">
+                15.900 TL
+            </div>
+
+
+            <p class="urun-aciklama">
+
+                Zarif detayları ve modern çizgileriyle
+                günlük kullanımda ve özel davetlerde
+                stilinize eşlik edecek seçkin bir
+                Luxora tasarımı.
+
+            </p>
+
+
+            <div class="urun-ozellikler">
+
+                <div>
+                    <strong>Materyal</strong>
+                    <span>14 Ayar Altın</span>
+                </div>
+
+                <div>
+                    <strong>Ürün Tipi</strong>
+                    <span>Bileklik</span>
+                </div>
+
+                <div>
+                    <strong>Durum</strong>
+                    <span class="stok">Stokta</span>
+                </div>
+
+            </div>
+
+
+            <div class="guven-bilgileri">
+
+                <div>✦ Özenli paketleme</div>
+                <div>♢ Güvenli alışveriş</div>
+                <div>✧ Hızlı teslimat</div>
+                <div>◇ Premium kalite</div>
+
+            </div>
+
+
+            <button
+                class="detay-sepet-btn"
+                onclick="sepeteEkle('Altın Bileklik', 15900, 'images/altin-bileklik.jpg')">
+
+                <span>Sepete Ekle</span>
+
+                <span>→</span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+
+<!-- SEPET -->
+
+<div id="sepet-panel" class="sepet-panel">
+
+    <div class="sepet-baslik">
+
+        <div>
+            <span>ALIŞVERİŞ</span>
+            <h2>Sepetim</h2>
+        </div>
+
+        <button
+            class="sepet-kapat"
+            onclick="sepetiKapat()">
+
+            ✕
+
+        </button>
+
+    </div>
+
+
+    <div id="sepet-urunler">
+
+        <div class="bos-sepet">
+
+            <span>◇</span>
+
+            <h3>Sepetiniz Boş</h3>
+
+            <p>
+                Beğendiğiniz ürünleri
+                sepetinize ekleyin.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="sepet-alt">
+
+        <div class="sepet-toplam">
+
+            <span>Toplam</span>
+
+            <strong id="sepet-toplam">
+                0 TL
+            </strong>
+
+        </div>
+
+
+        <button class="odeme-btn">
+            Güvenli Ödemeye Geç →
+        </button>
+
+
+        <small>
+            🔒 Güvenli alışveriş deneyimi
+        </small>
+
+    </div>
+
+</div>
+
+
+<div
+    id="sepet-overlay"
+    class="sepet-overlay"
+    onclick="sepetiKapat()">
+</div>
+
+
+
+<!-- FAVORİ -->
+
+<div id="favori-panel" class="favori-panel">
+
+    <div class="favori-baslik">
+
+        <div>
+            <span>SEÇKİLERİNİZ</span>
+            <h2>Favorilerim</h2>
+        </div>
+
+        <button
+            class="favori-kapat"
+            onclick="favorileriKapat()">
+
+            ✕
+
+        </button>
+
+    </div>
+
+
+    <div id="favori-urunler">
+
+        <div class="bos-favori">
+
+            <span>♡</span>
+
+            <h3>Favorileriniz Boş</h3>
+
+            <p>
+                Beğendiğiniz ürünleri
+                favorilerinize ekleyin.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div
+    id="favori-overlay"
+    class="favori-overlay"
+    onclick="favorileriKapat()">
+</div>
+
+
+
+<div id="toast" class="toast">
+
+    <div class="toast-ikon">
+        ✓
+    </div>
+
+    <div>
+
+        <strong id="toast-baslik">
+            İşlem başarılı
+        </strong>
+
+        <p id="toast-mesaj">
+            İşleminiz başarıyla tamamlandı.
+        </p>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
